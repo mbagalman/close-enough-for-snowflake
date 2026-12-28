@@ -1,0 +1,54 @@
+# === Operating System ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === SnowSQL ===
+# If you accidentally include your local SnowSQL config
+.snowsql/
+
+# === Shell Scripts ===
+# Make sure run_all.sh is executable, but don't ignore it.
+# (Include it in the repo; no need to ignore.)
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*~
+.project
+.metadata
+
+# === Logs and Temp Files ===
+*.log
+tmp/
+temp/
+
+# === Credentials & Secrets ===
+*.pem
+*.key
+*.env
+*.secret
+
+# === Misc ===
+# Backup files
+*~
+*.bak
+*.orig
+
+# === Claude Code (local agent config) ===
+.claude/
+
+# === Internal planning / working docs (local-only, not shipped) ===
+PLAN.md
+TICKETS.md
+RUNBOOK.md
+
+# === Archived / superseded material (kept locally, not published) ===
+archive/

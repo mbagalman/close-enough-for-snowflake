@@ -1,0 +1,13 @@
+# Normalize line endings so collaborators on different OSes get consistent diffs.
+# Text files are stored with LF in the repo and checked out native by default.
+* text=auto
+
+# SQL and shell scripts must use LF (shell scripts break with CRLF).
+*.sql text eol=lf
+*.sh  text eol=lf
+*.md  text eol=lf
+
+# Treat these as binary (never normalize / never diff as text).
+*.png binary
+*.jpg binary
+*.pdf binary
